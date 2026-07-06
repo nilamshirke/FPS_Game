@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://re6d0jlr47ol"]
+
+[ext_resource type="Script" uid="uid://cxd2qea8cpfwm" path="res://scenes/scripts/pickup.gd" id="1_pg2rt"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_p1s84"]
+radius = 0.4
+
+[node name="Pickup" type="Node3D" unique_id=1816171754]
+script = ExtResource("1_pg2rt")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1000698268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4054103, 0)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=251215682]
+shape = SubResource("SphereShape3D_p1s84")
+
+[node name="CooldownTimer" type="Timer" parent="." unique_id=999511960]
+wait_time = 60.0
+one_shot = true
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="timeout" from="CooldownTimer" to="." method="_on_cooldown_timer_timeout"]

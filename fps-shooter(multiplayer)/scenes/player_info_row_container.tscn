@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://c63frf26gte2q"]
+
+[ext_resource type="Script" uid="uid://c0pkgvwia3fkm" path="res://scenes/scripts/player_info_row_container.gd" id="1_8b8pr"]
+
+[node name="PlayerInfoRowContainer" type="VBoxContainer" unique_id=226241994]
+script = ExtResource("1_8b8pr")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=955310642]
+custom_minimum_size = Vector2(1024, 2)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1663956086]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="PlayerName" type="Label" parent="HBoxContainer" unique_id=40507277]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 22
+text = "Player_name"
+
+[node name="KillsAmount" type="Label" parent="HBoxContainer" unique_id=1472799031]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 22
+text = "0"
+horizontal_alignment = 1
+
+[node name="DeathsAmount" type="Label" parent="HBoxContainer" unique_id=853216974]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 22
+text = "0"
+horizontal_alignment = 1

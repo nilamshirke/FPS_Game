@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://1vl5mege3ry6"]
+
+[ext_resource type="PackedScene" uid="uid://bngliok8tnt0u" path="res://models/Grenade.glb" id="1_cvyik"]
+[ext_resource type="Script" uid="uid://brpdblpdn4s0n" path="res://scenes/scripts/grenade.gd" id="1_wxtds"]
+
+[node name="Grenade" type="Node3D" unique_id=597823122]
+script = ExtResource("1_wxtds")
+
+[node name="Grenade" parent="." unique_id=863826803 instance=ExtResource("1_cvyik")]
+transform = Transform3D(0.03, 0, 0, 0, 0.03, 0, 0, 0, 0.03, 0, 0, 0)

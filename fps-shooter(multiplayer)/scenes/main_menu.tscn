@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://dci5yopjolj7c"]
+
+[ext_resource type="Script" uid="uid://dt5148p5fvxc0" path="res://scenes/scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://d0rmsbp7piw75" path="res://scenes/scripts/quickplay_connection_ui.gd" id="2_ekxnf"]
+[ext_resource type="PackedScene" uid="uid://dynldp3g7jfq0" path="res://scenes/settings_widget.tscn" id="3_bqqt6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6cm7"]
+bg_color = Color(0.30980393, 0.30980393, 0.30980393, 0.78431374)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ekxnf"]
+bg_color = Color(0.5058824, 0.5058824, 0.5058824, 0.78431374)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bqqt6"]
+bg_color = Color(0.27058825, 0.27058825, 0.27058825, 0.78431374)
+
+[node name="MainMenu" type="Control" unique_id=1753792239]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+
+[node name="Menu" type="PanelContainer" parent="." unique_id=608544715]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -40.5
+offset_bottom = 40.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Menu" unique_id=1062775939]
+layout_mode = 2
+color = Color(0.19140625, 0.19140625, 0.19140625, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="Menu" unique_id=1992022639]
+layout_mode = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 50
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Menu/MarginContainer" unique_id=230229391]
+layout_mode = 2
+theme_override_constants/separation = 25
+alignment = 1
+
+[node name="GameName" type="Label" parent="Menu/MarginContainer/VBoxContainer" unique_id=1428473054]
+layout_mode = 2
+theme_override_font_sizes/font_size = 72
+text = "FPS Shooter"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="Menu/MarginContainer/VBoxContainer" unique_id=1600076424]
+layout_mode = 2
+theme_override_constants/separation = 75
+
+[node name="UsernameInput" type="LineEdit" parent="Menu/MarginContainer/VBoxContainer" unique_id=625464359]
+layout_mode = 2
+theme_override_font_sizes/font_size = 72
+placeholder_text = "Username"
+alignment = 1
+context_menu_enabled = false
+shortcut_keys_enabled = false
+
+[node name="PlayButton" type="Button" parent="Menu/MarginContainer/VBoxContainer" unique_id=51830577]
+layout_mode = 2
+theme_override_font_sizes/font_size = 72
+text = "Play"
+
+[node name="QuickplayConnectionUI" type="Control" parent="." unique_id=69229136]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_ekxnf")
+
+[node name="ColorRect" type="ColorRect" parent="QuickplayConnectionUI" unique_id=1803815080]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6862745)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="QuickplayConnectionUI" unique_id=2013733055]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="StatusLabel" type="Label" parent="QuickplayConnectionUI/VBoxContainer" unique_id=973060786]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 64
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="Button" parent="QuickplayConnectionUI/VBoxContainer" unique_id=2051191515]
+visible = false
+custom_minimum_size = Vector2(200, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_bqqt6")
+text = "Back"
+
+[node name="CancelButton" type="Button" parent="QuickplayConnectionUI/VBoxContainer" unique_id=2033644833]
+visible = false
+custom_minimum_size = Vector2(200, 75)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_bqqt6")
+text = "Cancel"
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=626681367]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="SettingsWidget" parent="MarginContainer" unique_id=1634347374 instance=ExtResource("3_bqqt6")]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+
+[connection signal="pressed" from="Menu/MarginContainer/VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="QuickplayConnectionUI/VBoxContainer/BackButton" to="QuickplayConnectionUI" method="_on_back_button_pressed"]
+[connection signal="pressed" from="QuickplayConnectionUI/VBoxContainer/CancelButton" to="QuickplayConnectionUI" method="_on_cancel_button_pressed"]

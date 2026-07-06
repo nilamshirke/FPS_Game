@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dht082orsuiik"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlry3"]
+bg_color = Color(0.14509805, 0.14509805, 0.14509805, 0.7882353)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oojiu"]
+resource_local_to_scene = true
+bg_color = Color(0.84765625, 0.84765625, 0.84765625, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="HealthBar" type="ProgressBar" unique_id=1142793717]
+custom_minimum_size = Vector2(256, 32)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/background = SubResource("StyleBoxFlat_nlry3")
+theme_override_styles/fill = SubResource("StyleBoxFlat_oojiu")
+max_value = 1.0
+value = 0.5
+show_percentage = false

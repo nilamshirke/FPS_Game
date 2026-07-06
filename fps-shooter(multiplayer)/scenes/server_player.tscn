@@ -1,0 +1,624 @@
+[gd_scene format=3 uid="uid://be4yviau3n4mc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g2els"]
+
+[sub_resource type="Animation" id="Animation_l71n6"]
+resource_name = "Knife_idle"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Knife:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector3(-6.0987384e-09, 0.5904624, 1.4528644), Vector3(-0.08761887, 0.5846919, 1.5843086), Vector3(-6.0987384e-09, 0.5904624, 1.4528644)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Knife:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector3(0.62313426, -0.33628762, -0.5282603), Vector3(0.62313426, -0.33628762, -0.5282603)]
+}
+
+[sub_resource type="Animation" id="Animation_ke2ow"]
+resource_name = "Knife_moving"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Knife:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(-1.5691681, -1.5691681, -1.5691681),
+"update": 0,
+"values": [Vector3(-6.0987384e-09, 0.5904624, 1.4528644), Vector3(-1.2698832e-09, 0.9008168, 1.4528644), Vector3(-6.0987384e-09, 0.5904624, 1.4528644)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Knife:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(-1.5691681, -1.5691681, -1.5691681),
+"update": 0,
+"values": [Vector3(0.62313426, -0.33628762, -0.5282603), Vector3(0.48590147, -0.33628762, -0.5282603), Vector3(0.62313426, -0.33628762, -0.5282603)]
+}
+
+[sub_resource type="Animation" id="Animation_ujl30"]
+resource_name = "Knife_shoot"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Knife:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-6.0987384e-09, 0.5904624, 1.4528644), Vector3(-0.3765571, 0.13660878, 2.639737), Vector3(-0.04499372, 0.15988803, 1.5151514), Vector3(-6.0987384e-09, 0.5904624, 1.4528644)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Knife:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.62313426, -0.33628762, -0.5282603), Vector3(0.62313426, 0.0018184185, -0.45534045), Vector3(0.62313426, -0.30523744, -0.9285631), Vector3(0.62313426, -0.33628762, -0.5282603)]
+}
+
+[sub_resource type="Animation" id="Animation_dqkch"]
+resource_name = "Pistol_idle"
+length = 1.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pistol:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.4),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-0.09777335, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pistol:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.4),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector3(0.53115636, -0.42135495, -0.591874), Vector3(0.531, -0.462, -0.592), Vector3(0.53115636, -0.42135495, -0.591874)]
+}
+
+[sub_resource type="Animation" id="Animation_qhqgy"]
+resource_name = "Pistol_moving"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pistol:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1),
+"transitions": PackedFloat32Array(-0.9330329, -0.9330329, -0.9330329, -0.9330329, -0.9330329),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-0.019442966, 0, 0), Vector3(0, 0, 0), Vector3(-0.019442966, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pistol:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1),
+"transitions": PackedFloat32Array(-0.9330329, -0.9330329, -0.9330329, -0.9330329, -0.9330329),
+"update": 0,
+"values": [Vector3(0.53115636, -0.42135495, -0.591874), Vector3(0.4661953, -0.46777242, -0.591874), Vector3(0.4012342, -0.42135495, -0.591874), Vector3(0.4661953, -0.46777242, -0.591874), Vector3(0.53115636, -0.42135495, -0.591874)]
+}
+
+[sub_resource type="Animation" id="Animation_qlg0r"]
+resource_name = "Pistol_shoot"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pistol:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(2, 2, 2),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.19730945, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pistol:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(2, 2, 2),
+"update": 0,
+"values": [Vector3(0.53115636, -0.42135495, -0.591874), Vector3(0.53115636, -0.39118356, -0.591874), Vector3(0.53115636, -0.42135495, -0.591874)]
+}
+
+[sub_resource type="Animation" id="Animation_3vyb7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CollisionShape3D:shape:height")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [2.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape3D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Knife:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-6.0987384e-09, 0.5904624, 1.4528644)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Knife:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.62313426, -0.33628762, -0.5282603)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Rifle:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 1.5707964, 0.02617994)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Rifle:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.60869277, -0.5182474, -1.2367396)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("SniperRifle:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-1.2498818e-05, -3.1415925, -1.8872694e-12)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("SniperRifle:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.54610395, -0.44241846, -3.7851822)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Pistol:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.068783425, 0, 0)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Pistol:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.53115636, -0.42135495, -0.591874)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Shotgun:rotation")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Shotgun:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.6703106, -0.81, -0.83)]
+}
+
+[sub_resource type="Animation" id="Animation_f1ej7"]
+resource_name = "Rifle_idle"
+length = 1.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rifle:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.4),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector3(0, 1.5707964, 0), Vector3(-2.4864986e-09, 1.5707964, 0.056915183), Vector3(0, 1.5707964, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rifle:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.4),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector3(0.60869277, -0.5182474, -1.2367396), Vector3(0.60869277, -0.4800895, -1.2367396), Vector3(0.60869277, -0.5182474, -1.2367396)]
+}
+
+[sub_resource type="Animation" id="Animation_oprun"]
+resource_name = "Rifle_moving"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rifle:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1),
+"transitions": PackedFloat32Array(-1.0717733, -1.0717733, -1.0717733, -1.0717733, -1.0717733),
+"update": 0,
+"values": [Vector3(0, 1.5707964, 0.02617994), Vector3(4.2966133e-09, 1.5707964, -0.072274074), Vector3(0, 1.5707964, 0.02617994), Vector3(4.2966133e-09, 1.5707964, -0.072274074), Vector3(0, 1.5707964, 0.02617994)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rifle:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1),
+"transitions": PackedFloat32Array(-1.0717733, -1.0717733, -1.0717733, -1.0717733, -1.0717733),
+"update": 0,
+"values": [Vector3(0.60869277, -0.5182474, -1.2367396), Vector3(0.5396111, -0.6087006, -1.2367396), Vector3(0.47052944, -0.5182474, -1.2367396), Vector3(0.5396111, -0.6087006, -1.2367396), Vector3(0.60869277, -0.5182474, -1.2367396)]
+}
+
+[sub_resource type="Animation" id="Animation_a8ls1"]
+resource_name = "Rifle_shoot"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Rifle:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 1.5707964, 0.02617994), Vector3(-4.2417034e-10, 1.5707964, 0.03588397), Vector3(0, 1.5707964, 0.02617994)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Rifle:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.60869277, -0.5182474, -1.2367396), Vector3(0.60869277, -0.51118976, -1.2232282), Vector3(0.60869277, -0.5182474, -1.2367396)]
+}
+
+[sub_resource type="Animation" id="Animation_d2wvv"]
+resource_name = "Shotgun_idle"
+length = 1.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Shotgun:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.4),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0), Vector3(0.0418879, -3.1415927, 0), Vector3(0, -3.1415925, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Shotgun:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.4),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector3(0.6703106, -0.81, -0.83), Vector3(0.67, -0.842, -0.83), Vector3(0.6703106, -0.81, -0.83)]
+}
+
+[sub_resource type="Animation" id="Animation_3v2ag"]
+resource_name = "Shotgun_moving"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Shotgun:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.73333335, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.6703106, -0.81, -0.83), Vector3(0.55720115, -0.9218285, -0.83), Vector3(0.44409168, -0.81, -0.83), Vector3(0.55720115, -0.9218285, -0.83), Vector3(0.6703106, -0.81, -0.83)]
+}
+
+[sub_resource type="Animation" id="Animation_jej6c"]
+resource_name = "Shotgun_shoot"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Shotgun:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0), Vector3(-0.37114426, -3.1415925, -5.876456e-08), Vector3(0, -3.1415925, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Shotgun:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.6703106, -0.81, -0.83), Vector3(0.67, -0.81, -0.3), Vector3(0.6703106, -0.81, -0.83)]
+}
+
+[sub_resource type="Animation" id="Animation_i4ail"]
+resource_name = "SniperRifle_idle"
+length = 1.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SniperRifle:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.4),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector3(-1.2498818e-05, -3.1415925, -1.8872694e-12), Vector3(0.034906585, -3.1415927, 0), Vector3(-1.2498818e-05, -3.1415925, -1.8872694e-12)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SniperRifle:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.4),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Vector3(0.54610395, -0.44241846, -3.7851822), Vector3(0.546, -0.556, -3.785), Vector3(0.54610395, -0.44241846, -3.7851822)]
+}
+
+[sub_resource type="Animation" id="Animation_a38lo"]
+resource_name = "SniperRifle_moving"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SniperRifle:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1),
+"transitions": PackedFloat32Array(-0.9330328, -0.9330328, -0.9330328, -0.9330328, -0.9330328),
+"update": 0,
+"values": [Vector3(-1.2498818e-05, -3.1415925, -1.8872694e-12), Vector3(0.011140154, -3.1415925, 1.6821864e-09), Vector3(-1.2498817e-05, -3.1415925, -1.8872694e-12), Vector3(0.011140154, -3.1415925, 1.6821864e-09), Vector3(-1.2498818e-05, -3.1415925, -1.8872694e-12)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SniperRifle:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1),
+"transitions": PackedFloat32Array(-0.9330328, -0.9330328, -0.9330328, -0.9330328, -0.9330328),
+"update": 0,
+"values": [Vector3(0.54610395, -0.44241846, -3.7851822), Vector3(0.51113105, -0.46956813, -3.7851822), Vector3(0.47615814, -0.44241846, -3.7851822), Vector3(0.51113105, -0.46956813, -3.7851822), Vector3(0.54610395, -0.44241846, -3.7851822)]
+}
+
+[sub_resource type="Animation" id="Animation_4ni07"]
+resource_name = "SniperRifle_shoot"
+length = 1.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SniperRifle:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-1.2498818e-05, -3.1415925, -1.8872694e-12), Vector3(-0.054204967, -3.1415925, -8.192749e-09), Vector3(-1.2498818e-05, -3.1415925, -1.8872694e-12)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SniperRifle:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.13333334, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0.54610395, -0.44241846, -3.7851822), Vector3(0.54610395, -0.44241846, -2.8223162), Vector3(0.54610395, -0.44241846, -3.7851822)]
+}
+
+[sub_resource type="Animation" id="Animation_g2els"]
+resource_name = "crouch"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CollisionShape3D:shape:height")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [2.0, 1.4]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape3D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, -0.3, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qhqgy"]
+_data = {
+&"Knife_idle": SubResource("Animation_l71n6"),
+&"Knife_moving": SubResource("Animation_ke2ow"),
+&"Knife_shoot": SubResource("Animation_ujl30"),
+&"Pistol_idle": SubResource("Animation_dqkch"),
+&"Pistol_moving": SubResource("Animation_qhqgy"),
+&"Pistol_shoot": SubResource("Animation_qlg0r"),
+&"RESET": SubResource("Animation_3vyb7"),
+&"Rifle_idle": SubResource("Animation_f1ej7"),
+&"Rifle_moving": SubResource("Animation_oprun"),
+&"Rifle_shoot": SubResource("Animation_a8ls1"),
+&"Shotgun_idle": SubResource("Animation_d2wvv"),
+&"Shotgun_moving": SubResource("Animation_3v2ag"),
+&"Shotgun_shoot": SubResource("Animation_jej6c"),
+&"SniperRifle_idle": SubResource("Animation_i4ail"),
+&"SniperRifle_moving": SubResource("Animation_a38lo"),
+&"SniperRifle_shoot": SubResource("Animation_4ni07"),
+&"crouch": SubResource("Animation_g2els")
+}
+
+[node name="PlayerServer" type="CharacterBody3D" unique_id=1482938851]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=565227739]
+shape = SubResource("CapsuleShape3D_g2els")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1655498390]
+libraries/ = SubResource("AnimationLibrary_qhqgy")
+playback_default_blend_time = 0.5
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

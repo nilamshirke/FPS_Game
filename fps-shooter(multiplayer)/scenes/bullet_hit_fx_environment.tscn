@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bf3x0j17wpl7u"]
+
+[ext_resource type="Script" uid="uid://diyq7jcrvfws5" path="res://scenes/scripts/bullet_hit_fx.gd" id="1_lwfy2"]
+[ext_resource type="Texture2D" uid="uid://brucoc5me1rts" path="res://addons/kenney_particle_pack/circle_05.png" id="1_qy4w3"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_lwfy2"]
+direction = Vector3(1, 1, 0)
+spread = 80.0
+initial_velocity_min = 2.0
+initial_velocity_max = 4.0
+gravity = Vector3(0, -5, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kdgdt"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(1, 0.88235295, 0.4, 1)
+albedo_texture = ExtResource("1_qy4w3")
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="QuadMesh" id="QuadMesh_xypo0"]
+material = SubResource("StandardMaterial3D_kdgdt")
+size = Vector2(0.1, 0.1)
+
+[node name="BulletHitFxEnvironment" type="Node3D" unique_id=1112843862]
+script = ExtResource("1_lwfy2")
+
+[node name="Decal" type="Decal" parent="." unique_id=1538527156]
+size = Vector3(0.1, 0.2, 0.1)
+texture_albedo = ExtResource("1_qy4w3")
+modulate = Color(0.03137255, 0.03137255, 0.03137255, 0.9411765)
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1474454464]
+emitting = false
+amount = 4
+lifetime = 0.2
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_lwfy2")
+draw_pass_1 = SubResource("QuadMesh_xypo0")
+
+[node name="QueueFreeTimer" type="Timer" parent="." unique_id=464127037]
+wait_time = 10.0
+autostart = true
+
+[connection signal="timeout" from="QueueFreeTimer" to="." method="queue_free"]

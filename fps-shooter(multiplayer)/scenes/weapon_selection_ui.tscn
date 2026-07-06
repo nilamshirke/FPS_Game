@@ -1,0 +1,200 @@
+[gd_scene format=3 uid="uid://dfe2pmdvevjhj"]
+
+[ext_resource type="Texture2D" uid="uid://qlx0x2osou5c" path="res://sprites/rifle-image.png" id="1_2qxyp"]
+[ext_resource type="Script" uid="uid://dpc4mldgc635x" path="res://scenes/scripts/weapon_selection_ui.gd" id="1_4loj5"]
+[ext_resource type="Texture2D" uid="uid://boexolwwyi6yr" path="res://sprites/shotgun-image.png" id="2_4loj5"]
+[ext_resource type="Texture2D" uid="uid://c66udjtfadq6s" path="res://sprites/sniper-image.png" id="3_g41k3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_71ayh"]
+bg_color = Color(0.22670749, 0.22670749, 0.22670746, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nng5t"]
+bg_color = Color(1, 1, 1, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6n4s0"]
+bg_color = Color(1, 1, 1, 0.8)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tbc7q"]
+bg_color = Color(1, 1, 1, 0.5254902)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[node name="WeaponSelectionUI" type="Control" unique_id=1327352926 groups=["WeaponSelectionUI"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4loj5")
+
+[node name="TimeLeft" type="Label" parent="." unique_id=749197333]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -41.0
+offset_top = 75.0
+offset_right = 41.0
+offset_bottom = 174.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 72
+text = "30"
+
+[node name="Background" type="ColorRect" parent="." unique_id=1392628349]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0.4117647)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1773446519]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 75
+alignment = 1
+
+[node name="Rifle" type="Panel" parent="HBoxContainer" unique_id=813118988]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_71ayh")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Rifle" unique_id=356522983]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Rifle/VBoxContainer" unique_id=2130157035]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("1_2qxyp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="HBoxContainer/Rifle/VBoxContainer" unique_id=1066660680]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Rifle"
+horizontal_alignment = 1
+
+[node name="RifleButton" type="Button" parent="HBoxContainer/Rifle" unique_id=1935094123]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_nng5t")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6n4s0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tbc7q")
+
+[node name="Sniper" type="Panel" parent="HBoxContainer" unique_id=102852305]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_71ayh")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Sniper" unique_id=657031339]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Sniper/VBoxContainer" unique_id=385672456]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("3_g41k3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="HBoxContainer/Sniper/VBoxContainer" unique_id=196131537]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Sniper"
+horizontal_alignment = 1
+
+[node name="SniperButton" type="Button" parent="HBoxContainer/Sniper" unique_id=2096207485]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_nng5t")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6n4s0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tbc7q")
+
+[node name="Shotgun" type="Panel" parent="HBoxContainer" unique_id=1841081680]
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_71ayh")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Shotgun" unique_id=1511513372]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Shotgun/VBoxContainer" unique_id=502843895]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("2_4loj5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="HBoxContainer/Shotgun/VBoxContainer" unique_id=1914729225]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Shotgun"
+horizontal_alignment = 1
+
+[node name="ShotgunButton" type="Button" parent="HBoxContainer/Shotgun" unique_id=98604988]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_nng5t")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6n4s0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tbc7q")
+
+[node name="AutoSelectTimer" type="Timer" parent="." unique_id=2020727946]
+wait_time = 10.0
+one_shot = true
+
+[connection signal="pressed" from="HBoxContainer/Rifle/RifleButton" to="." method="_on_rifle_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/Sniper/SniperButton" to="." method="_on_sniper_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/Shotgun/ShotgunButton" to="." method="_on_shotgun_button_pressed"]
+[connection signal="timeout" from="AutoSelectTimer" to="." method="_on_auto_select_timer_timeout"]

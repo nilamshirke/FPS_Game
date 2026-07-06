@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cb5huv87fij73"]
+
+[ext_resource type="PackedScene" uid="uid://dht082orsuiik" path="res://scenes/health_bar.tscn" id="1_oojiu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oojiu"]
+resource_local_to_scene = true
+bg_color = Color(0.84765625, 0.84765625, 0.84765625, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="PlayerInfo" type="Control" unique_id=1287743380]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=971755271]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="UsernameLabel" type="Label" parent="VBoxContainer" unique_id=188526018]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 48
+text = "Player_name"
+horizontal_alignment = 1
+
+[node name="HealthBar" parent="VBoxContainer" unique_id=1142793717 instance=ExtResource("1_oojiu")]
+layout_mode = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_oojiu")

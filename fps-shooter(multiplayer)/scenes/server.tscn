@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://f1yh8xym5034"]
+
+[ext_resource type="Script" uid="uid://k7shliixlh4n" path="res://scenes/scripts/server.gd" id="1_m3u1i"]
+
+[node name="Server" type="Node" unique_id=60622191]
+script = ExtResource("1_m3u1i")
+
+[node name="ClockSyncTimer" type="Timer" parent="." unique_id=382369044]
+
+[connection signal="timeout" from="ClockSyncTimer" to="." method="_on_clock_sync_timer_timeout"]

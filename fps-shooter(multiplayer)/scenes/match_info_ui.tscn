@@ -1,0 +1,210 @@
+[gd_scene format=3 uid="uid://bl4fg3qdsoux1"]
+
+[ext_resource type="Script" uid="uid://brc6maadqhanv" path="res://scenes/scripts/match_info_ui.gd" id="1_qeqwa"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ntkjn"]
+bg_color = Color(0, 0.5294118, 1, 0.7058824)
+skew = Vector2(-0.3, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_drwp3"]
+bg_color = Color(1, 1, 1, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qeqwa"]
+bg_color = Color(1, 0.3019608, 0, 0.7058824)
+skew = Vector2(0.3, 0)
+
+[sub_resource type="Animation" id="Animation_qeqwa"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_drwp3"]
+resource_name = "animate_eliminated_label"
+length = 1.5
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 1.4, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [1.5707963267948966, -0.17453292519943295, -0.17453292519943295, -1.5707963267948966]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.099999994, 1.4, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 0, 0, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_v3vam"]
+_data = {
+&"RESET": SubResource("Animation_qeqwa"),
+&"animate_eliminated_label": SubResource("Animation_drwp3")
+}
+
+[node name="MatchInfoUI" type="Control" unique_id=1328436309 groups=["MatchInfoUI"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_qeqwa")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=715351377]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=11333697]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="BlueTeamScorePanel" type="Panel" parent="MarginContainer/HBoxContainer" unique_id=561735505]
+custom_minimum_size = Vector2(96, 48)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_ntkjn")
+
+[node name="BlueScore" type="Label" parent="MarginContainer/HBoxContainer/BlueTeamScorePanel" unique_id=1946761576]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 36
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MatchTimeLeftPanel" type="Panel" parent="MarginContainer/HBoxContainer" unique_id=494799779]
+custom_minimum_size = Vector2(108, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_drwp3")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/MatchTimeLeftPanel" unique_id=1611762249]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer/MatchTimeLeftPanel/MarginContainer" unique_id=1594997912]
+layout_mode = 2
+alignment = 1
+
+[node name="Minutes" type="Label" parent="MarginContainer/HBoxContainer/MatchTimeLeftPanel/MarginContainer/HBoxContainer" unique_id=390847735]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "00"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Colon" type="Label" parent="MarginContainer/HBoxContainer/MatchTimeLeftPanel/MarginContainer/HBoxContainer" unique_id=2053337104]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = ":"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Seconds" type="Label" parent="MarginContainer/HBoxContainer/MatchTimeLeftPanel/MarginContainer/HBoxContainer" unique_id=1380822061]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "00"
+vertical_alignment = 1
+
+[node name="RedTeamScorePanel" type="Panel" parent="MarginContainer/HBoxContainer" unique_id=2011205603]
+custom_minimum_size = Vector2(96, 48)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_qeqwa")
+
+[node name="RedScore" type="Label" parent="MarginContainer/HBoxContainer/RedTeamScorePanel" unique_id=1882553287]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 36
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EliminationTextsContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1486315014]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+alignment = 2
+
+[node name="EliminatedLabel" type="Label" parent="." unique_id=646375897]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -142.5
+offset_top = -195.5
+offset_right = 142.5
+offset_bottom = -128.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_font_sizes/font_size = 48
+text = "ELIMINATED"
+horizontal_alignment = 1
+
+[node name="EliminateLabelAnimationPlayer" type="AnimationPlayer" parent="EliminatedLabel" unique_id=2101613910]
+libraries/ = SubResource("AnimationLibrary_v3vam")

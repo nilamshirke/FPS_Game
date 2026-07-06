@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://cx830h8h8iv23"]
+
+[ext_resource type="Texture2D" uid="uid://cgbve58ngd2dc" path="res://sprites/damage-view.png" id="1_5ysmq"]
+[ext_resource type="PackedScene" uid="uid://dht082orsuiik" path="res://scenes/health_bar.tscn" id="1_ahhtf"]
+[ext_resource type="Script" uid="uid://betustagih5n0" path="res://scenes/scripts/health_change_mask.gd" id="2_6fi6k"]
+[ext_resource type="Texture2D" uid="uid://cohnv30xvkwhl" path="res://sprites/hand-grenade.png" id="2_oo0fn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6fi6k"]
+resource_local_to_scene = true
+bg_color = Color(0.84765625, 0.84765625, 0.84765625, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="HUD" type="Control" unique_id=1056152349]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HealthChangeMask" type="TextureRect" parent="." unique_id=628495886 groups=["HealthChangeMask"]]
+modulate = Color(1, 0, 0, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_5ysmq")
+expand_mode = 1
+script = ExtResource("2_6fi6k")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1126053125]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="HealthBar" parent="MarginContainer" unique_id=1142793717 instance=ExtResource("1_ahhtf")]
+custom_minimum_size = Vector2(640, 32)
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_styles/fill = SubResource("StyleBoxFlat_6fi6k")
+
+[node name="GrenadeInfoContainer" type="HBoxContainer" parent="MarginContainer" unique_id=659529640]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="GrenadeIcon" type="TextureRect" parent="MarginContainer/GrenadeInfoContainer" unique_id=1121339741]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+texture = ExtResource("2_oo0fn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GrenadeAmountLabel" type="Label" parent="MarginContainer/GrenadeInfoContainer" unique_id=1585770757]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 48
+text = "2"

@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://bd575dolvwcl6"]
+
+[ext_resource type="Script" uid="uid://dajqao0w0yylu" path="res://scenes/scripts/match_end_info_ui.gd" id="1_5dvo8"]
+[ext_resource type="Texture2D" uid="uid://ig2e7yy4s5os" path="res://sprites/kills-icon.png" id="1_acw1r"]
+[ext_resource type="Texture2D" uid="uid://b4cn0y6oeo2x" path="res://sprites/deaths-icon.png" id="2_5dvo8"]
+
+[node name="MatchEndInfoUI" type="Control" unique_id=715808882]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5dvo8")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=428200068]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.01449585, 0.1484375, 0.041702747, 0.83137256)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1233769028]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1714083303]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="BlueTeamInfoContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1289688574]
+modulate = Color(0, 0.5294118, 1, 1)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 60
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/BlueTeamInfoContainer" unique_id=1935872428]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer/BlueTeamInfoContainer/HBoxContainer" unique_id=1651676969]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "BLUE TEAM"
+horizontal_alignment = 1
+
+[node name="BlueTeamScoreLabel" type="Label" parent="MarginContainer/VBoxContainer/BlueTeamInfoContainer/HBoxContainer" unique_id=1748975348]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 1
+
+[node name="BlueTeamPlayerInfoContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/BlueTeamInfoContainer" unique_id=1864512428]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/BlueTeamInfoContainer/BlueTeamPlayerInfoContainer" unique_id=1034927979]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Spacer" type="Control" parent="MarginContainer/VBoxContainer/BlueTeamInfoContainer/BlueTeamPlayerInfoContainer/HBoxContainer" unique_id=412173856]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="KillsIcon" type="TextureRect" parent="MarginContainer/VBoxContainer/BlueTeamInfoContainer/BlueTeamPlayerInfoContainer/HBoxContainer" unique_id=931759998]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+texture = ExtResource("1_acw1r")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DeathsIcon" type="TextureRect" parent="MarginContainer/VBoxContainer/BlueTeamInfoContainer/BlueTeamPlayerInfoContainer/HBoxContainer" unique_id=800257631]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+texture = ExtResource("2_5dvo8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Spacer" type="Control" parent="MarginContainer/VBoxContainer/BlueTeamInfoContainer/BlueTeamPlayerInfoContainer" unique_id=1343617117]
+layout_mode = 2
+
+[node name="RedTeamInfoContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1915195500]
+modulate = Color(1, 0.3019608, 0.023529412, 1)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 60
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/RedTeamInfoContainer" unique_id=1114501168]
+layout_mode = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer/RedTeamInfoContainer/HBoxContainer" unique_id=1989389173]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "RED TEAM"
+horizontal_alignment = 1
+
+[node name="RedTeamScoreLabel" type="Label" parent="MarginContainer/VBoxContainer/RedTeamInfoContainer/HBoxContainer" unique_id=631342510]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 1
+
+[node name="RedTeamPlayerInfoContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/RedTeamInfoContainer" unique_id=1049918840]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/RedTeamInfoContainer/RedTeamPlayerInfoContainer" unique_id=544061242]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Spacer" type="Control" parent="MarginContainer/VBoxContainer/RedTeamInfoContainer/RedTeamPlayerInfoContainer/HBoxContainer" unique_id=2009780975]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="KillsIcon" type="TextureRect" parent="MarginContainer/VBoxContainer/RedTeamInfoContainer/RedTeamPlayerInfoContainer/HBoxContainer" unique_id=1503454162]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+texture = ExtResource("1_acw1r")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DeathsIcon" type="TextureRect" parent="MarginContainer/VBoxContainer/RedTeamInfoContainer/RedTeamPlayerInfoContainer/HBoxContainer" unique_id=328069190]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+texture = ExtResource("2_5dvo8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Spacer" type="Control" parent="MarginContainer/VBoxContainer/RedTeamInfoContainer/RedTeamPlayerInfoContainer" unique_id=641332888]
+layout_mode = 2
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1593800488]
+custom_minimum_size = Vector2(192, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "Return to menu
+"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

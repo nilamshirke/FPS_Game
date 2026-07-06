@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://c3y853dl7ndfe"]
+
+[ext_resource type="Script" uid="uid://dbmmolp5wakcf" path="res://scenes/scripts/player_server_dummy.gd" id="1_s3e3y"]
+[ext_resource type="Script" uid="uid://dtdaulmwk1vxq" path="res://scenes/scripts/hitbox.gd" id="1_u8aon"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g2els"]
+
+[sub_resource type="Animation" id="Animation_l71n6"]
+resource_name = "Knife_idle"
+length = 2.0
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_ke2ow"]
+resource_name = "Knife_moving"
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_ujl30"]
+resource_name = "Knife_shoot"
+length = 0.6
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_dqkch"]
+resource_name = "Pistol_idle"
+length = 1.4
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_qhqgy"]
+resource_name = "Pistol_moving"
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_qlg0r"]
+resource_name = "Pistol_shoot"
+length = 0.4
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_3vyb7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CollisionShape3D:shape:height")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [2.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape3D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Head:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0.3982377, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_f1ej7"]
+resource_name = "Rifle_idle"
+length = 1.4
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_oprun"]
+resource_name = "Rifle_moving"
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_a8ls1"]
+resource_name = "Rifle_shoot"
+length = 0.1
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_d2wvv"]
+resource_name = "Shotgun_idle"
+length = 1.4
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_3v2ag"]
+resource_name = "Shotgun_moving"
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_jej6c"]
+resource_name = "Shotgun_shoot"
+length = 0.6
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_i4ail"]
+resource_name = "SniperRifle_idle"
+length = 1.4
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_a38lo"]
+resource_name = "SniperRifle_moving"
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_4ni07"]
+resource_name = "SniperRifle_shoot"
+length = 1.6
+loop_mode = 1
+
+[sub_resource type="Animation" id="Animation_g2els"]
+resource_name = "crouch"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CollisionShape3D:shape:height")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [2.0, 1.4]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape3D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, -0.3, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Head:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0.3982377, 0), Vector3(0, 0.098, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qhqgy"]
+_data = {
+&"Knife_idle": SubResource("Animation_l71n6"),
+&"Knife_moving": SubResource("Animation_ke2ow"),
+&"Knife_shoot": SubResource("Animation_ujl30"),
+&"Pistol_idle": SubResource("Animation_dqkch"),
+&"Pistol_moving": SubResource("Animation_qhqgy"),
+&"Pistol_shoot": SubResource("Animation_qlg0r"),
+&"RESET": SubResource("Animation_3vyb7"),
+&"Rifle_idle": SubResource("Animation_f1ej7"),
+&"Rifle_moving": SubResource("Animation_oprun"),
+&"Rifle_shoot": SubResource("Animation_a8ls1"),
+&"Shotgun_idle": SubResource("Animation_d2wvv"),
+&"Shotgun_moving": SubResource("Animation_3v2ag"),
+&"Shotgun_shoot": SubResource("Animation_jej6c"),
+&"SniperRifle_idle": SubResource("Animation_i4ail"),
+&"SniperRifle_moving": SubResource("Animation_a38lo"),
+&"SniperRifle_shoot": SubResource("Animation_4ni07"),
+&"crouch": SubResource("Animation_g2els")
+}
+
+[node name="PlayerServer" type="CharacterBody3D" unique_id=1482938851]
+collision_layer = 2
+script = ExtResource("1_s3e3y")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=565227739]
+shape = SubResource("CapsuleShape3D_g2els")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1655498390]
+libraries/ = SubResource("AnimationLibrary_qhqgy")
+playback_default_blend_time = 0.5
+
+[node name="Hitboxes" type="Node3D" parent="." unique_id=1193029113]
+
+[node name="Area3D" type="Area3D" parent="Hitboxes" unique_id=839806453]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_u8aon")
+metadata/_custom_type_script = "uid://dtdaulmwk1vxq"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitboxes/Area3D" unique_id=2001933466]
+shape = SubResource("CapsuleShape3D_g2els")
+
+[node name="Head" type="Node3D" parent="." unique_id=709075989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3982377, 0)
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ct7gcj27r24nd"]
+
+[ext_resource type="Script" uid="uid://28qj1usrq5go" path="res://scenes/scripts/local_game_scene_manager.gd" id="1_s3esy"]
+
+[node name="MainGame" type="Node" unique_id=6638903]
+
+[node name="LocalGameSceneManager" type="Node" parent="." unique_id=1142067308 groups=["LocalGameSceneManager"]]
+script = ExtResource("1_s3esy")

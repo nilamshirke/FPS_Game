@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://puqynqx8tj1l"]
+
+[node name="EliminationText" type="RichTextLabel" unique_id=635299748]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/normal_font_size = 24
+bbcode_enabled = true
+text = "Player_name eliminated Player_name"
+fit_content = true
+autowrap_mode = 0
+
+[node name="QueueFreeTimer" type="Timer" parent="." unique_id=1674277033]
+wait_time = 5.0
+autostart = true
+
+[connection signal="timeout" from="QueueFreeTimer" to="." method="queue_free"]
